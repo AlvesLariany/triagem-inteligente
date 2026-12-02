@@ -1,0 +1,20 @@
+[project]
+name = "triagem-inteligente"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Lariany", email = "info.larianyalves@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "datasets>=5.2.0",
+    "ruff>=0.17.6",
+]
+
+[project.scripts]
+triagem-inteligente = "triagem_inteligente:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
